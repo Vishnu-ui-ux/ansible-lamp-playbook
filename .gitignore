@@ -1,0 +1,12 @@
+# SSH Keys
+*.pem
+
+# Ansible retry files
+*.retry
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc

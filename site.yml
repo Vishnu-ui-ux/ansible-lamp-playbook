@@ -1,0 +1,10 @@
+---
+- name: Configure LAMP Server on Amazon Linux 2023
+  hosts: web
+  become: yes
+
+  roles:
+    - common
+    - apache
+    - php
+    - mariadb

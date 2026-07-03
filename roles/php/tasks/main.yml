@@ -1,0 +1,13 @@
+---
+- name: Install PHP Packages
+  dnf:
+    name: "{{ php_packages }}"
+    state: present
+
+- name: Create PHP Info Page
+  copy:
+    dest: "{{ web_root }}/info.php"
+    content: |
+      <?php
+      phpinfo();
+      ?>

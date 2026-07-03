@@ -1,0 +1,11 @@
+apache_package: httpd
+
+php_packages:
+  - php
+  - php-cli
+  - php-fpm
+  - php-mysqlnd
+
+mariadb_package: mariadb105-server
+
+web_root: /var/www/html
